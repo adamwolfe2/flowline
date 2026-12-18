@@ -27,17 +27,17 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "MyVSL | AI Funnel Builder That Books Calls",
-    description: "Three questions. Smart scoring. Automatic calendar routing.",
+    description: "Describe your business once. AI writes the quiz, scores every lead, and routes the best ones straight to your calendar.",
     url: appUrl,
-    images: [{ url: `${appUrl}/og.jpg`, width: 1200, height: 630 }],
+    images: [{ url: `${appUrl}/og-myvsl-v2.jpg`, width: 1200, height: 630, alt: "MyVSL: Your VSL funnel, built in 60 seconds." }],
     type: "website",
     siteName: "MyVSL",
   },
   twitter: {
     card: "summary_large_image",
     title: "MyVSL | AI Funnel Builder That Books Calls",
-    description: "Build quiz-to-calendar booking funnels in minutes.",
-    images: [`${appUrl}/og.jpg`],
+    description: "Describe your business once. AI writes the quiz, scores every lead, and routes the best ones straight to your calendar.",
+    images: [{ url: `${appUrl}/og-myvsl-v2.jpg`, width: 1200, height: 630, alt: "MyVSL: Your VSL funnel, built in 60 seconds." }],
   },
 };
 
